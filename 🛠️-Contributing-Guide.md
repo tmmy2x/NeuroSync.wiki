@@ -1,0 +1,1 @@
+Duplicates and expands on CONTRIBUTING.md
