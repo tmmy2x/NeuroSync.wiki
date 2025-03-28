@@ -1,0 +1,1 @@
+Full setup guide (dev, Docker, frontend/backend explained)
